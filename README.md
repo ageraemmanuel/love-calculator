@@ -60,4 +60,4 @@ Add a screenshot or GIF demo here
 
 📧 Email: support@semba.tech
 
-💼 LinkedIn: linkedin.com/in/yourprofile
+💼 LinkedIn: linkedin.com/in/agera-emmanuel
